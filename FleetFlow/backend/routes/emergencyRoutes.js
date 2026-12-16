@@ -1,0 +1,10 @@
+const express = require("express");
+const { authenticate, authorize } = require("../middleware/authMiddleware");
+const controller = require("../controllers/emergencyController");
+const router = express.Router();
+const managers = [authenticate, authorize("FLEET_MANAGER", "TRIP_MANAGER", "MAINTENANCE_MANAGER", "SUPER_ADMIN")];
+router.get("/", ...managers, controller.list);
+router.get("/resources", ...managers, controller.resources);
+router.get("/:id", ...managers, controller.detail);
+router.patch("/:id", ...managers, controller.update);
+module.exports = router;

@@ -1,0 +1,212 @@
+.tm-shell .fm-nav{overflow:auto;max-height:calc(100vh - 230px);padding-right:2px}.tm-shell .fm-nav::-webkit-scrollbar{width:5px}.tm-shell .fm-nav::-webkit-scrollbar-thumb{background:#334155;border-radius:10px}.tm-kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.tm-attention{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tm-attention>div{border:1px solid #e5e9f0;border-radius:12px;padding:16px;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center}.tm-attention svg{grid-row:span 2}.tm-attention strong{font-size:24px}.tm-attention span{font-size:12px;color:#667085}.tm-modal-label{display:block;margin:15px 0;color:#43546c;font-size:13px}.tm-modal-label select,.tm-modal-label textarea{display:block;width:100%;margin-top:7px}.tm-pager{display:flex;justify-content:flex-end;align-items:center;gap:14px;padding:14px 0}.tm-pager button{border:1px solid #d8dee8;background:#fff;border-radius:8px;padding:8px 12px;cursor:pointer}.tm-pager button:disabled{opacity:.5;cursor:not-allowed}.tm-notifications{display:flex;flex-direction:column}.tm-notifications>div{display:flex;gap:12px;align-items:flex-start;padding:15px 4px;border-bottom:1px solid #e8ecf2}.tm-notifications>div:last-child{border-bottom:0}.tm-notifications p{margin:4px 0;color:#52637a}.tm-notifications small{color:#7b8798}.tm-notifications>div>div{flex:1}.tm-notifications>div>.fm-badge{margin-left:auto}.fm-badge.normal{background:#eef2f7;color:#52637a}.fm-badge.info{background:#e8f1ff;color:#245ca8}.fm-badge.warning{background:#fff4d6;color:#8a5a00}.fm-badge.critical{background:#ffe7e7;color:#b42318}@media(max-width:1100px){.tm-kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:800px){.tm-kpi-grid,.tm-attention{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tm-kpi-grid,.tm-attention{grid-template-columns:1fr}}
+.tm-calendar-controls{display:flex;gap:8px;align-items:center;margin:12px 0;flex-wrap:wrap}.tm-calendar-controls button,.tm-calendar-controls input{padding:8px 12px;border:1px solid #dbe1ea;border-radius:8px;background:#fff}.tm-calendar-controls button.primary{background:#111827;color:#fff}.fm-filters label{display:flex;gap:5px;align-items:center;font-size:13px;color:#64748b}.fm-filters input[type=date]{padding:9px;border:1px solid #dbe1ea;border-radius:8px}
+@media (max-width: 900px) {
+  .tm-shell .fm-sidebar {
+    width: min(260px, 85vw);
+  }
+  .tm-shell .fm-main {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .tm-shell .fm-header {
+    padding-right: 68px;
+    min-width: 0;
+  }
+  .tm-shell .fm-header > div {
+    min-width: 0;
+  }
+
+  .tm-shell .fm-table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 650px) {
+  .tm-shell .fm-content {
+    padding: 16px 14px 30px;
+  }
+
+  .tm-shell .fm-header {
+    padding: 14px 68px 14px 14px;
+  }
+
+  .tm-shell .fm-header h1 {
+    font-size: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .tm-calendar-controls {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .tm-calendar-controls button,
+  .tm-calendar-controls input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .tm-shell .fm-filters {
+    width: 100%;
+  }
+
+  .tm-shell .fm-filters label,
+  .tm-shell .fm-filters select,
+  .tm-shell .fm-filters input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .tm-shell .fm-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tm-shell .fm-modal {
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .tm-shell .fm-content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .tm-shell .fm-header h1 {
+    font-size: 18px;
+  }
+}
+.tm-responsive-select {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.tm-responsive-select-native {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.tm-responsive-select-trigger {
+  display: none;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 10px 36px 10px 10px;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  background: #fff;
+  color: #334155;
+  font: inherit;
+  line-height: 1.25;
+  text-align: left;
+  position: relative;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.tm-responsive-select-trigger:focus-visible {
+  outline: 2px solid #94a3b8;
+  outline-offset: 1px;
+}
+
+.tm-responsive-select-trigger .placeholder {
+  color: #334155;
+}
+
+.tm-responsive-select-chevron {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  line-height: 1;
+  color: #475569;
+  pointer-events: none;
+}
+
+.tm-responsive-select-menu {
+  z-index: 10000;
+  background: #fff;
+  border: 1px solid #94a3b8;
+  border-radius: 0;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.tm-responsive-select-option {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 0;
+  background: #fff;
+  color: #1e3a5f;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.tm-responsive-select-option:hover,
+.tm-responsive-select-option:focus-visible {
+  background: #eef4ff;
+  outline: none;
+}
+
+.tm-responsive-select-option.selected {
+  background: #2563eb;
+  color: #fff;
+}
+
+@media (max-width: 650px) {
+  .tm-shell .tm-responsive-select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .tm-shell .tm-responsive-select-native {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .tm-shell .tm-responsive-select-trigger {
+    display: block;
+  }
+
+  .tm-shell .fm-filters .tm-responsive-select {
+    flex: 1 1 auto;
+  }
+
+  .tm-shell .fm-form-grid .tm-responsive-select,
+  .tm-shell .tm-modal-label .tm-responsive-select {
+    width: 100%;
+  }
+}

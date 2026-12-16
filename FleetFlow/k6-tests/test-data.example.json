@@ -1,0 +1,15 @@
+{
+  "baseUrl": "http://localhost:5000",
+  "note": "Example only. Use test records created in a dedicated development/test database. Do not put credentials or tokens here.",
+  "ids": {
+    "trip": "ID_OF_DISPOSABLE_TEST_TRIP",
+    "vehicle": "ID_OF_DISPOSABLE_TEST_VEHICLE",
+    "driver": "ID_OF_DISPOSABLE_TEST_DRIVER",
+    "user": "ID_OF_DISPOSABLE_TEST_USER"
+  },
+  "payloadExamples": {
+    "replaceWithActualRouteSchema": {
+      "note": "Read the controller/model for the exact required fields before copying a payload into api-cases.json."
+    }
+  }
+}

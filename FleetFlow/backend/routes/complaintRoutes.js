@@ -1,0 +1,18 @@
+const express = require("express");
+const c = require("../controllers/complaintController");
+const { authenticate, authorize } = require("../middleware/authMiddleware");
+const router = express.Router();
+router.use(authenticate);
+router.post("/", authorize("CUSTOMER"), c.create);
+router.get("/my", authorize("CUSTOMER"), c.myList);
+router.get("/analytics", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.analytics);
+router.get("/", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.managerList);
+router.get("/:id", authorize("CUSTOMER", "FLEET_MANAGER", "SUPER_ADMIN"), c.getOne);
+router.get("/:id/attachments/:attachmentId", authorize("CUSTOMER", "FLEET_MANAGER", "SUPER_ADMIN"), c.getAttachment);
+router.patch("/:id/status", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.updateStatus);
+router.patch("/:id/assign", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.assign);
+router.post("/:id/messages", authorize("CUSTOMER", "FLEET_MANAGER", "SUPER_ADMIN"), c.addMessage);
+router.post("/:id/resolve", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.resolve);
+router.post("/:id/reopen", authorize("CUSTOMER"), c.reopen);
+router.post("/:id/close", authorize("FLEET_MANAGER", "SUPER_ADMIN"), c.close);
+module.exports = router;

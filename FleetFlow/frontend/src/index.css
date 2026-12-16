@@ -1,0 +1,85 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+body {
+  margin: 0;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+  font: inherit;
+}
+.ff-pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 2px 2px;margin-top:4px;font-size:13px}.ff-pagination-info{color:#64748b;font-weight:600}.ff-pagination-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.ff-pagination-controls button{min-width:34px;height:34px;padding:0 10px;border:1px solid #dbe3ee;border-radius:8px;background:#fff;color:#334155;font-weight:700;cursor:pointer}.ff-pagination-controls button:hover:not(:disabled){border-color:#ef2323;color:#ef2323}.ff-pagination-controls button.active{background:#ef2323;border-color:#ef2323;color:#fff}.ff-pagination-controls button:disabled{opacity:.45;cursor:not-allowed}.ff-pagination-ellipsis{padding:0 3px;color:#94a3b8;font-weight:800}.ff-pagination-size{display:flex;align-items:center;gap:6px;color:#64748b;font-weight:600;margin-right:4px}.ff-pagination-size select{height:34px;border:1px solid #dbe3ee;border-radius:8px;background:#fff;padding:0 8px;color:#334155}.ff-pagination-empty{text-align:center;padding:24px;color:#64748b}
+@media(max-width:640px){.ff-pagination{align-items:stretch}.ff-pagination-info{width:100%}.ff-pagination-controls{width:100%;justify-content:flex-start}.ff-pagination-controls button{min-width:32px;padding:0 8px}.ff-pagination-size{margin-right:auto}}
+
+
+/* Keep dashboard typography stable on first load and after a hard refresh.
+   Use system sans-serif fallbacks if Google Fonts is unavailable/offline. */
+html, body, #root {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+.finance-page, .finance-page *,
+.fm-shell, .fm-shell *,
+.driver-shell, .driver-shell *,
+.customer-shell, .customer-shell * {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+/* Driver and Fleet Manager navigation stays scrollable while the brand and
+   logout controls remain visible in short windows and on smaller screens. */
+.driver-sidebar, .fm-sidebar {
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+}
+.driver-nav, .fm-nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #64748b #182235;
+  padding-bottom: 8px;
+}
+.driver-nav::-webkit-scrollbar, .fm-nav::-webkit-scrollbar { width: 7px; }
+.driver-nav::-webkit-scrollbar-track, .fm-nav::-webkit-scrollbar-track { background: #182235; border-radius: 8px; }
+.driver-nav::-webkit-scrollbar-thumb, .fm-nav::-webkit-scrollbar-thumb { background: #64748b; border-radius: 8px; }
+.driver-logout, .fm-logout { flex: 0 0 auto; }

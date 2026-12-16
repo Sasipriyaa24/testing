@@ -1,0 +1,1542 @@
+{
+  "description": "Literal API URL occurrences found in frontend JavaScript/JSX/TypeScript source. Dynamic URLs and calls assembled across variables may not appear as complete literals; compare with api-cases.json.",
+  "totalOccurrences": 256,
+  "calls": [
+    {
+      "urlLiteral": "${API_URL}/api/auth/verify-reset-otp",
+      "source": "src/pages/VerifyResetOtp.jsx",
+      "line": 59,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/forgot-password",
+      "source": "src/pages/VerifyResetOtp.jsx",
+      "line": 100,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "/api/maintenance/predictive",
+      "source": "src/pages/PredictiveMaintenance.jsx",
+      "line": 22,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/predictive/run",
+      "source": "src/pages/PredictiveMaintenance.jsx",
+      "line": 35,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/predictive/alerts/${alert._id}/status",
+      "source": "src/pages/PredictiveMaintenance.jsx",
+      "line": 45,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/logout",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 241,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/overview",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 570,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trip-requests?${q}",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 853,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/drivers",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 856,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/drivers",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 888,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 950,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-requests/${r._id}/status",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 998,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips?${q}",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1771,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/drivers",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1774,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips/${modal.trip._id}/assign-driver",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1869,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips/${modal.trip._id}/assign-vehicle",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1884,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips/${modal.trip._id}/reschedule",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1899,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/trips/${modal.trip._id}/cancel",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 1916,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/${endpoint}?page=${page}&limit=${limit}",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 2692,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/conflicts",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 2852,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-manager/notifications?limit=10",
+      "source": "src/pages/TripManagerDashboard.jsx",
+      "line": 2974,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trips?status=IN_PROGRESS",
+      "source": "src/pages/CustomerTracking.jsx",
+      "line": 24,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trips?status=PAUSED",
+      "source": "src/pages/CustomerTracking.jsx",
+      "line": 24,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trips/${selected}/tracking",
+      "source": "src/pages/CustomerTracking.jsx",
+      "line": 25,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/routes/${selected}",
+      "source": "src/pages/CustomerTracking.jsx",
+      "line": 28,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/signup",
+      "source": "src/pages/Signup.jsx",
+      "line": 133,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "/api/driver/vehicle",
+      "source": "src/pages/DriverVehicle.jsx",
+      "line": 76,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/vehicle/${v._id}",
+      "source": "src/pages/DriverVehicle.jsx",
+      "line": 157,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/vehicle",
+      "source": "src/pages/DriverVehicle.jsx",
+      "line": 158,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/vehicle/${v._id}/documents",
+      "source": "src/pages/DriverVehicle.jsx",
+      "line": 198,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/vehicle/${v._id}/submit-approval",
+      "source": "src/pages/DriverVehicle.jsx",
+      "line": 230,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/profile",
+      "source": "src/pages/CustomerProfile.jsx",
+      "line": 6,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/profile",
+      "source": "src/pages/CustomerProfile.jsx",
+      "line": 6,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/attendance?date=${date}",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/leaves?status=PENDING",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/shifts?from=${date}&to=${date}",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/leaves/${id}/${action}",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 14,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/attendance/mark",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/shifts",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/shifts/${id}",
+      "source": "src/pages/DriverAttendanceManagement.jsx",
+      "line": 18,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/profile",
+      "source": "src/pages/DriverProfile.jsx",
+      "line": 6,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/profile",
+      "source": "src/pages/DriverProfile.jsx",
+      "line": 6,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trips?search=${encodeURIComponent(search)}&status=${status}&page=${page}&limit=${limit}",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles?page=1&limit=100",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers?page=1&limit=100",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trips/${modal.trip._id}",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trips",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trips/${id}/${type}",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 11,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trips/${t._id}",
+      "source": "src/pages/TripsPage.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/forgot-password",
+      "source": "src/pages/ForgotPassword.jsx",
+      "line": 27,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "/api/customer/trips/${id}",
+      "source": "src/pages/CustomerTripDetails.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trips/${id}/charges",
+      "source": "src/pages/CustomerTripDetails.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/ratings/trips/${id}",
+      "source": "src/pages/CustomerTripDetails.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/ratings/trips/${id}",
+      "source": "src/pages/CustomerTripDetails.jsx",
+      "line": 20,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/logout",
+      "source": "src/pages/DriverLayout.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/google",
+      "source": "src/pages/Login.jsx",
+      "line": 66,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/login",
+      "source": "src/pages/Login.jsx",
+      "line": 273,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/mfa/verify-login",
+      "source": "src/pages/Login.jsx",
+      "line": 343,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/mfa/enroll-login",
+      "source": "src/pages/Login.jsx",
+      "line": 356,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/mfa/confirm-login",
+      "source": "src/pages/Login.jsx",
+      "line": 367,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "/api/leaves/me",
+      "source": "src/pages/DriverLeave.jsx",
+      "line": 11,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/leaves",
+      "source": "src/pages/DriverLeave.jsx",
+      "line": 14,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/leaves/${id}/cancel",
+      "source": "src/pages/DriverLeave.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/emergencies",
+      "source": "src/pages/EmergencyBreakdownManager.jsx",
+      "line": 25,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/emergencies/resources",
+      "source": "src/pages/EmergencyBreakdownManager.jsx",
+      "line": 25,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/emergencies/${item._id}",
+      "source": "src/pages/EmergencyBreakdownManager.jsx",
+      "line": 37,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/emergencies/${selected._id}",
+      "source": "src/pages/EmergencyBreakdownManager.jsx",
+      "line": 59,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders",
+      "source": "src/pages/EmergencyBreakdownManager.jsx",
+      "line": 72,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 56,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/routes/${id}",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 72,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/routes/${id}/optimize",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 76,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/gps/trips/${id}",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 250,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/routes/${id}/recalculate",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 371,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}/accept",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 408,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}/start",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 431,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}/pause",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 457,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}/resume",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 480,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips/${id}/complete",
+      "source": "src/pages/DriverTripDetails.jsx",
+      "line": 502,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/management/dashboard",
+      "source": "src/pages/ManagementDashboard.jsx",
+      "line": 52,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/logout",
+      "source": "src/pages/ManagementDashboard.jsx",
+      "line": 75,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors?${query}",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 26,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/dashboard",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 26,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/work-orders",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 26,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/finance-queue",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 27,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/${vendor._id}",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 36,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/${editing._id}",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 41,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 41,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/quotations",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 42,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/purchase-orders",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 43,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/expenses",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 44,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/payments",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 45,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/purchase-orders/${id}/status",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 49,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vendors/expenses/${id}/verification",
+      "source": "src/pages/VendorSupplierManagement.jsx",
+      "line": 50,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/proof-of-delivery/driver/trips",
+      "source": "src/pages/ProofOfDelivery.jsx",
+      "line": 68,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/proof-of-delivery",
+      "source": "src/pages/ProofOfDelivery.jsx",
+      "line": 73,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/proof-of-delivery/customer",
+      "source": "src/pages/ProofOfDelivery.jsx",
+      "line": 97,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/proof-of-delivery/manager${status?",
+      "source": "src/pages/ProofOfDelivery.jsx",
+      "line": 97,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/assignments?page=${page}&limit=${limit}",
+      "source": "src/pages/AssignmentsPage.jsx",
+      "line": 223,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles?page=1&limit=100",
+      "source": "src/pages/AssignmentsPage.jsx",
+      "line": 224,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers?page=1&limit=100",
+      "source": "src/pages/AssignmentsPage.jsx",
+      "line": 225,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/assignments",
+      "source": "src/pages/AssignmentsPage.jsx",
+      "line": 247,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/assignments/${id}",
+      "source": "src/pages/AssignmentsPage.jsx",
+      "line": 265,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/logout",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 27,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/dashboard",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 53,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/expenses/${id}/proof",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 55,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/expenses?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 56,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/${base}/${id}/${action}",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 57,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/expenses",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 58,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/fuel?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 60,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/options",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 62,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/fuel",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 62,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/maintenance-costs",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 63,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/trip-expenses?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 65,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/options",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 66,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/trip-expenses",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 66,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/driver-expenses?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 68,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/options",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 69,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/driver-expenses",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 69,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/invoices?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 71,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/invoices/${x._id}/issue",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 71,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/options",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 72,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/invoices",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 72,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/payments?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 74,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/payments/${x._id}/complete",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 74,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/payments/${x._id}/cancel",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 74,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/invoices?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 75,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/payments",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 75,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/budgets?limit=100",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 77,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/budgets",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 78,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/reports/${type}${query?",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 80,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/profile",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 83,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/profile",
+      "source": "src/pages/FinanceManagerDashboard.jsx",
+      "line": 83,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/shifts/me",
+      "source": "src/pages/DriverShifts.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/logout",
+      "source": "src/pages/RoleDashboard.jsx",
+      "line": 88,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/customer/invoices",
+      "source": "src/pages/RoleDashboard.jsx",
+      "line": 850,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/finance/customer/invoices",
+      "source": "src/pages/RoleDashboard.jsx",
+      "line": 879,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trip-history?page=${page}&limit=${limit}&search=${encodeURIComponent(search)}&vehicle=${encodeURIComponent(vehicle)}",
+      "source": "src/pages/CustomerHistory.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/dashboard-overview",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 113,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 114,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/overview-extras",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 115,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/vehicles?active=true&page=${vehiclePageOverride}&limit=${overviewVehicleLimit}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 116,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/drivers?active=true&page=${driverPageOverride}&limit=${overviewDriverLimit}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 117,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/vehicles?active=true&${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 172,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/drivers?active=true&${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 174,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/trips?${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 176,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/tracking?${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 178,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/fuel?${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 180,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/maintenance?${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 182,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/expenses?${query.toString()}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 184,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/reports${\n            reportQuery.toString()\n              ? ",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 186,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/settings",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 192,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/export/${resource}",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 300,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/logout",
+      "source": "src/pages/SuperAdminDashboard.jsx",
+      "line": 399,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/dashboard",
+      "source": "src/pages/CustomerOverview.jsx",
+      "line": 16,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/issues",
+      "source": "src/pages/DriverIssues.jsx",
+      "line": 42,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/issues",
+      "source": "src/pages/DriverIssues.jsx",
+      "line": 86,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/permissions",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users?limit=100",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/permissions/${role}",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${u._id||u.id}/reset-access",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 16,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/mfa/enroll",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 18,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/mfa/confirm",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/sessions",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 20,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/sessions/${id}",
+      "source": "src/pages/SuperAdminSecurity.jsx",
+      "line": 21,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/live-fleet",
+      "source": "src/pages/DriverLiveFleetMap.jsx",
+      "line": 54,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/routes/${selected.trip._id}/recalculate",
+      "source": "src/pages/DriverLiveFleetMap.jsx",
+      "line": 86,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/dashboard",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 55,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/logout",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 74,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/requests?${query.toString()}",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 342,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/requests/${id}/status",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 359,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 470,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 523,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders/${id}/start",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 536,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders/${id}/release",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 546,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders/${order._id}/complete",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 604,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vehicles",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 642,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/work-orders",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 682,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/schedules",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 709,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/vehicles",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 733,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/schedules",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 741,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/history",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 770,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/costs",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 777,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/profile",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 789,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/maintenance/profile",
+      "source": "src/pages/MaintenanceManagerDashboard.jsx",
+      "line": 797,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trips?${q.toString()}",
+      "source": "src/pages/CustomerTrips.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 228,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${encodeURIComponent(userId)}/role",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 379,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${encodeURIComponent(userId)}/status",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 435,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${encodeURIComponent(userId)}",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 491,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${encodeURIComponent(getId(user))}",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 552,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users/${encodeURIComponent(userId)}",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 670,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/admin/users",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 671,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/logout",
+      "source": "src/pages/UserManagementPage.jsx",
+      "line": 729,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/inspections/checklist",
+      "source": "src/pages/DriverInspections.jsx",
+      "line": 41,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips?limit=100",
+      "source": "src/pages/DriverInspections.jsx",
+      "line": 42,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/inspections",
+      "source": "src/pages/DriverInspections.jsx",
+      "line": 43,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/inspections",
+      "source": "src/pages/DriverInspections.jsx",
+      "line": 72,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/reset-password",
+      "source": "src/pages/ResetPassword.jsx",
+      "line": 54,
+      "inferredMethod": "GET/OTHER"
+    },
+    {
+      "urlLiteral": "/api/routes/health",
+      "source": "src/pages/FleetManagerDashboard.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fleet-manager/dashboard",
+      "source": "src/pages/FleetManagerDashboard.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/summary?${params}",
+      "source": "src/pages/AnalyticsDashboard.jsx",
+      "line": 100,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/inspections/maintenance${q}",
+      "source": "src/pages/VehicleInspections.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/inspections/maintenance/${row._id}/release",
+      "source": "src/pages/VehicleInspections.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/contact",
+      "source": "src/pages/Home.jsx",
+      "line": 60,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/public/dashboard-overview",
+      "source": "src/pages/Home.jsx",
+      "line": 86,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles?search=${encodeURIComponent(search)}&status=${status}&page=${page}&limit=${limit}",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers?page=1&limit=100",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${modal.vehicle._id}",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${vehicleId}/documents",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${v._id}",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 18,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${v._id}/approval",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 19,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${v._id}",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 20,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles/${vehicleId}/documents/${documentId}",
+      "source": "src/pages/VehiclesPage.jsx",
+      "line": 27,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/attendance/me",
+      "source": "src/pages/DriverAttendance.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/attendance/${kind}",
+      "source": "src/pages/DriverAttendance.jsx",
+      "line": 14,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fleet-manager/extras/live-fleet",
+      "source": "src/pages/FleetManagerExtras.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fleet-manager/extras/drivers/performance",
+      "source": "src/pages/FleetManagerExtras.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fleet-manager/extras/customer-ratings",
+      "source": "src/pages/FleetManagerExtras.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fleet-manager/extras/vehicles/${v._id}/history",
+      "source": "src/pages/FleetManagerExtras.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/records",
+      "source": "src/pages/DriverRecords.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/expenses/${id}/proof",
+      "source": "src/pages/DriverRecords.jsx",
+      "line": 13,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/expenses/submit",
+      "source": "src/pages/DriverRecords.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers?search=${encodeURIComponent(search)}&status=${status}&page=${page}&limit=${limit}",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 12,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers/${modal.driver._id}",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 13,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 13,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers/${driverId}/license-document",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 13,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers/${d._id}/status",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 14,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers/${driverId}/license-document",
+      "source": "src/pages/DriversPage.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/invoices?page=${page}&limit=${limit}",
+      "source": "src/pages/CustomerBilling.jsx",
+      "line": 8,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/dashboard",
+      "source": "src/pages/DriverOverview.jsx",
+      "line": 21,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/logout",
+      "source": "src/pages/FleetManagerLayout.jsx",
+      "line": 11,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-requests?search=${encodeURIComponent(search)}&status=${status}&page=${page}&limit=${limit}",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 46,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/vehicles?status=AVAILABLE&page=1&limit=100",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 47,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/drivers?status=AVAILABLE&page=1&limit=100",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 48,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-requests/${request._id}/status",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 83,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-requests/${request._id}/ai-assign",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 102,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/trip-requests/${modal.request._id}/schedule",
+      "source": "src/pages/TripRequestsPage.jsx",
+      "line": 122,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trips?${q}",
+      "source": "src/pages/DriverTrips.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/auth/change-password",
+      "source": "src/pages/ChangePassword.jsx",
+      "line": 9,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/driver/trip-history?${q}",
+      "source": "src/pages/DriverHistory.jsx",
+      "line": 10,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/customer/trip-requests",
+      "source": "src/pages/CustomerTripRequest.jsx",
+      "line": 15,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/logout",
+      "source": "src/pages/CustomerLayout.jsx",
+      "line": 23,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fuel-analytics/summary",
+      "source": "src/components/FuelMonitoringPanel.jsx",
+      "line": 21,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fuel-analytics/alerts?status=OPEN&limit=8",
+      "source": "src/components/FuelMonitoringPanel.jsx",
+      "line": 22,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/fuel-analytics/alerts/${alert._id}/status",
+      "source": "src/components/FuelMonitoringPanel.jsx",
+      "line": 44,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/summary?${query}",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 53,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/reports/history?limit=5",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 54,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/reports/send-now",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 66,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/reports/history?limit=5",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 69,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/reports/history?limit=5",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 77,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/analytics/reports/run-all",
+      "source": "src/components/AnalyticsReportPanel.jsx",
+      "line": 86,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/notifications?limit=30",
+      "source": "src/components/NotificationBell.jsx",
+      "line": 17,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/notifications/${id}/read",
+      "source": "src/components/NotificationBell.jsx",
+      "line": 39,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "/api/notifications/read-all",
+      "source": "src/components/NotificationBell.jsx",
+      "line": 47,
+      "inferredMethod": null
+    },
+    {
+      "urlLiteral": "${API_URL}/api/auth/refresh",
+      "source": "src/services/api.js",
+      "line": 41,
+      "inferredMethod": "GET/OTHER"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+const express = require("express");
+const { authenticate, authorize } = require("../middleware/authMiddleware");
+const controller = require("../controllers/driverShiftController");
+const router = express.Router();
+router.use(authenticate);
+router.get("/me", authorize("DRIVER"), controller.getMyShifts);
+router.get("/", authorize("SUPER_ADMIN", "FLEET_MANAGER", "TRIP_MANAGER", "DISPATCHER"), controller.getShifts);
+router.post("/", authorize("SUPER_ADMIN", "FLEET_MANAGER", "TRIP_MANAGER", "DISPATCHER"), controller.createShift);
+router.put("/:id", authorize("SUPER_ADMIN", "FLEET_MANAGER", "TRIP_MANAGER", "DISPATCHER"), controller.updateShift);
+module.exports = router;

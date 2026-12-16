@@ -1,0 +1,11 @@
+const express = require("express");
+const { authenticate, authorize } = require("../middleware/authMiddleware");
+const c = require("../controllers/fuelAnalyticsController");
+const router = express.Router();
+const canView = [authenticate, authorize("FLEET_MANAGER", "SUPER_ADMIN", "FINANCE_MANAGER")];
+const canManage = [authenticate, authorize("FLEET_MANAGER", "SUPER_ADMIN")];
+router.get("/summary", ...canView, c.summary);
+router.get("/vehicles/:id", ...canView, c.vehicleDetail);
+router.get("/alerts", ...canView, c.listAlerts);
+router.patch("/alerts/:id/status", ...canManage, c.updateAlertStatus);
+module.exports = router;

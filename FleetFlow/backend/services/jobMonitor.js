@@ -1,0 +1,4 @@
+const logger=require("../utils/logger");
+const { randomUUID }=require("crypto");
+async function monitorJob(name,task,{maxAttempts=3,alert}={}){const runId=randomUUID();const started=Date.now();for(let attempt=1;attempt<=maxAttempts;attempt++){try{const result=await task({runId,attempt});logger.info("background_job_succeeded",{job:name,runId,attempt,durationMs:Date.now()-started});return result;}catch(error){logger.error("background_job_failed",{job:name,runId,attempt,durationMs:Date.now()-started,errorCode:error.code||"JOB_FAILED",message:error.message});if(attempt===maxAttempts){if(alert)await Promise.resolve(alert({job:name,runId,attempt,error})).catch(e=>logger.error("job_alert_failed",{job:name,message:e.message}));throw error;}await new Promise(resolve=>setTimeout(resolve,Math.min(60000,1000*2**(attempt-1))));}}}
+module.exports={monitorJob};

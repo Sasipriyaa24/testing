@@ -1,0 +1,11 @@
+const express = require("express");
+const { authenticate, authorize } = require("../middleware/authMiddleware");
+const controller = require("../controllers/driverAttendanceController");
+const router = express.Router();
+router.use(authenticate);
+router.post("/check-in", authorize("DRIVER"), controller.checkIn);
+router.post("/check-out", authorize("DRIVER"), controller.checkOut);
+router.get("/me", authorize("DRIVER"), controller.getMyAttendance);
+router.get("/", authorize("SUPER_ADMIN", "FLEET_MANAGER", "TRIP_MANAGER", "DISPATCHER"), controller.getAttendanceManagement);
+router.post("/mark", authorize("SUPER_ADMIN", "FLEET_MANAGER", "TRIP_MANAGER", "DISPATCHER"), controller.markAttendance);
+module.exports = router;
